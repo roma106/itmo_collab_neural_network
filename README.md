@@ -47,3 +47,11 @@ The first run downloads MNIST into `data/` (internet required). Later runs use t
 The original 60,000 training images are split into 55,000 training and 5,000 validation images with a fixed seed (42). The official 10,000 test images are kept separate for final evaluation. Only the training loader shuffles its data. Each image is converted into a float tensor with shape `[1, 28, 28]` and pixel values in `[0, 1]`. The default batch size is 128.
 
 The program prints dataset sizes and the shapes of the first training batch. No model is trained yet.
+
+## Stage 3 — Activation comparison and perovskite model
+
+Additional dependencies required: `scipy` and `matplotlib` (add them to `requirements.txt` or install directly).
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install scipy matplotlib
+.\.venv\Scripts\python.exe src/main.py
