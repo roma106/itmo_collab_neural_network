@@ -31,8 +31,4 @@ def load_mnist(
     validation_loader = DataLoader(validation_data, batch_size=batch_size)
     test_loader = DataLoader(test_data, batch_size=batch_size)
 
-<<<<<<< HEAD
     return train_loader, validation_loader, test_loader
-=======
-    return train_loader, validation_loader, test_loader
->>>>>>> 49187a4bb54050d83e320bd7d562e23ee20c573b
